@@ -1,3 +1,5 @@
+![Kubernetes Architecture](k8simage.png)
+
 **K8's Basic**
 1) What is Kubernetes?
 
